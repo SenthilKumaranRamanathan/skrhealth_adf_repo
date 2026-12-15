@@ -202,7 +202,14 @@
 			{
 				"name": "Update Failed Status",
 				"type": "Script",
-				"dependsOn": [],
+				"dependsOn": [
+					{
+						"activity": "Bronze to Silver",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
 				"policy": {
 					"timeout": "0.12:00:00",
 					"retry": 2,
@@ -220,7 +227,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "update ctrl.audit_log\nset status = 'Failed', end_time= SYSUTCDATETIME()\nwhere adf_run_id= '@{pipeline().parameters.adf_run_id}' and table_id= @{item().table_id} ",
+								"value": "update ctrl.audit_log\nset status = 'Success', end_time= SYSUTCDATETIME(), record_written= 50 \nwhere adf_run_id= '@{pipeline().parameters.adf_run_id}' and table_id= @{pipeline().parameters.table_id}",
 								"type": "Expression"
 							}
 						}
