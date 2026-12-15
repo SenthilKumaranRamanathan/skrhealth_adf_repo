@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-skrhealth"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://srkhealthproject.dfs.core.windows.net/"
+		},
+		"LS_AzureSQLDB_properties_typeProperties_server": {
+			"value": "skrhealth-server.database.windows.net"
+		},
+		"LS_AzureSQLDB_properties_typeProperties_database": {
+			"value": "sql-db-skrhealth"
+		},
+		"LS_AzureSQLDB_properties_typeProperties_userName": {
+			"value": "skrhealth"
+		},
+		"LS_keyvault_properties_typeProperties_baseUrl": {
+			"value": "https://skrhealth-keyvault.vault.azure.net/"
+		},
+		"ls_postgressql_properties_typeProperties_server": {
+			"value": "ep-lucky-cake-ar66n0yy-pooler.c-4.us-west-2.aws.neon.tech"
+		},
+		"ls_postgressql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"ls_postgressql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1214-012102-l7xcz542"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
